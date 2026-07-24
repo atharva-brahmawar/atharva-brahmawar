@@ -1,4 +1,4 @@
-# Hi, I'm Atharva Brahmawar 👋
+# Hi, I'm Atharva👋
 
 ## Software Engineer | AI & Data Science Graduate
 
@@ -22,6 +22,3 @@ I'm passionate about building scalable software solutions and learning cloud tec
 ### 📂 Featured Projects
 - PostGuru – AI-powered social media planner
 - Movie Search App
-
-### 📫 Connect with me
-- LinkedIn: linkedin.com/in/atharva-brahmawar
