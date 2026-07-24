@@ -22,7 +22,6 @@ I'm passionate about building scalable software solutions and learning cloud tec
 ### 📂 Featured Projects
 - PostGuru – AI-powered social media planner
 - Movie Search App
-- Banking Security System
 
 ### 📫 Connect with me
 - LinkedIn: linkedin.com/in/atharva-brahmawar
