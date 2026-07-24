@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Atharva Brahmawar 👋
 
-<!--
-**atharva-brahmawar/atharva-brahmawar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software Engineer | AI & Data Science Graduate
 
-Here are some ideas to get you started:
+I'm passionate about building scalable software solutions and learning cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- Java & Data Structures
+- AWS Cloud Practitioner (CLF-C02)
+- Backend Development
+- Spring Boot
+
+### 💻 Tech Stack
+- Java
+- Python
+- SQL
+- Flutter
+- Firebase
+- REST APIs
+- Git & GitHub
+
+### 📂 Featured Projects
+- PostGuru – AI-powered social media planner
+- Movie Search App
+- Banking Security System
+
+### 📫 Connect with me
+- LinkedIn: linkedin.com/in/atharva-brahmawar
